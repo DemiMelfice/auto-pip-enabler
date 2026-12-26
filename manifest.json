@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Auto-PiP Enabler",
+  "version": "1.0.0",
+  "description": "Automatically enters native Picture-in-Picture when you switch away from a playing Netflix tab, and exits when you return.",
+  "minimum_chrome_version": "134",
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.netflix.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
